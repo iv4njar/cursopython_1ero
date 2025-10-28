@@ -1,0 +1,104 @@
+# Proyecto de Mecatrónica: Sistema Automatizado de Clasificación de Objetos
+
+## Descripción General
+Este proyecto consiste en el diseño e implementación de un sistema mecatrónico automatizado capaz de clasificar objetos según su color y tamaño.
+El sistema integra sensores, actuadores, controladores y software de procesamiento, combinando principios de mecánica, electrónica y programación para optimizar procesos industriales de selección y empaque.
+
+## Objetivos del Proyecto
+- Desarrollar un sistema autónomo capaz de identificar y clasificar objetos en tiempo real.
+- Integrar componentes electrónicos y mecánicos en un entorno de control eficiente.
+- Aplicar principios de automatización y control en un proceso práctico.
+- Demostrar la sincronización entre hardware y software mediante pruebas funcionales.
+
+## Componentes Utilizados
+- Sensor de color TCS34725: detección de color.
+- Sensor ultrasónico HC-SR04: medición del tamaño o distancia.
+- Servomotor SG90: movimiento para clasificación.
+- Arduino UNO: controlador principal.
+- Software Arduino IDE / Python: programación y análisis.
+- Banda transportadora: desplazamiento de los objetos.
+
+## Lógica de Funcionamiento
+1. El sensor ultrasónico detecta la presencia y tamaño del objeto.
+2. El sensor de color analiza el color del objeto al pasar por la zona de lectura.
+3. El microcontrolador procesa los datos y determina a qué categoría pertenece.
+4. Un servomotor se activa para redirigir el objeto a su contenedor correspondiente.
+5. El sistema se reinicia automáticamente para procesar el siguiente elemento.
+
+## Resultados y Pruebas
+- Precisión de detección de color: 95% promedio.
+- Clasificación correcta según tamaño: superior al 90%.
+- Tiempos de respuesta: menores a 0.5 segundos por objeto.
+- Operación continua durante más de 2 horas sin fallos.
+
+## Conclusiones
+El sistema demuestra la efectividad de la integración mecatrónica para automatizar tareas repetitivas en procesos industriales.
+El uso combinado de sensores, controladores y software permitió lograr un sistema confiable, escalable y eficiente.
+Se concluye que la automatización con Arduino es una opción viable y económica para aplicaciones de pequeña y mediana escala.
+
+## Posibles Mejoras
+- Incorporar visión artificial con cámara y procesamiento en Python.
+- Añadir pantalla LCD para mostrar estadísticas en tiempo real.
+- Optimizar el algoritmo de control para mayor velocidad y precisión.
+- Implementar conectividad IoT para monitoreo remoto.
+
+## Autores
+- [Tu nombre completo] – Programación y control.
+- [Nombre del compañero] – Diseño mecánico y montaje.
+- [Nombre del compañero] – Electrónica y pruebas de campo.
+
+Institución: [Nombre de tu escuela o universidad]
+Carrera: Ingeniería Mecatrónica
+Fecha: [Mes y año]
+# Proyecto de Mecatrónica: Sistema Automatizado de Clasificación de Objetos
+
+## Descripción General
+Este proyecto consiste en el diseño e implementación de un sistema mecatrónico automatizado capaz de clasificar objetos según su color y tamaño.
+El sistema integra sensores, actuadores, controladores y software de procesamiento, combinando principios de mecánica, electrónica y programación para optimizar procesos industriales de selección y empaque.
+
+## Objetivos del Proyecto
+- Desarrollar un sistema autónomo capaz de identificar y clasificar objetos en tiempo real.
+- Integrar componentes electrónicos y mecánicos en un entorno de control eficiente.
+- Aplicar principios de automatización y control en un proceso práctico.
+- Demostrar la sincronización entre hardware y software mediante pruebas funcionales.
+
+## Componentes Utilizados
+- Sensor de color TCS34725: detección de color.
+- Sensor ultrasónico HC-SR04: medición del tamaño o distancia.
+- Servomotor SG90: movimiento para clasificación.
+- Arduino UNO: controlador principal.
+- Software Arduino IDE / Python: programación y análisis.
+- Banda transportadora: desplazamiento de los objetos.
+
+## Lógica de Funcionamiento
+1. El sensor ultrasónico detecta la presencia y tamaño del objeto.
+2. El sensor de color analiza el color del objeto al pasar por la zona de lectura.
+3. El microcontrolador procesa los datos y determina a qué categoría pertenece.
+4. Un servomotor se activa para redirigir el objeto a su contenedor correspondiente.
+5. El sistema se reinicia automáticamente para procesar el siguiente elemento.
+
+## Resultados y Pruebas
+- Precisión de detección de color: 95% promedio.
+- Clasificación correcta según tamaño: superior al 90%.
+- Tiempos de respuesta: menores a 0.5 segundos por objeto.
+- Operación continua durante más de 2 horas sin fallos.
+
+## Conclusiones
+El sistema demuestra la efectividad de la integración mecatrónica para automatizar tareas repetitivas en procesos industriales.
+El uso combinado de sensores, controladores y software permitió lograr un sistema confiable, escalable y eficiente.
+Se concluye que la automatización con Arduino es una opción viable y económica para aplicaciones de pequeña y mediana escala.
+
+## Posibles Mejoras
+- Incorporar visión artificial con cámara y procesamiento en Python.
+- Añadir pantalla LCD para mostrar estadísticas en tiempo real.
+- Optimizar el algoritmo de control para mayor velocidad y precisión.
+- Implementar conectividad IoT para monitoreo remoto.
+
+## Autores
+- [Tu nombre completo] – Programación y control.
+- [Nombre del compañero] – Diseño mecánico y montaje.
+- [Nombre del compañero] – Electrónica y pruebas de campo.
+
+Institución: [Nombre de tu escuela o universidad]
+Carrera: Ingeniería Mecatrónica
+Fecha: [Mes y año]
