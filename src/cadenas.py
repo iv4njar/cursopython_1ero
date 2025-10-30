@@ -55,3 +55,30 @@ print("Hola","¡"+fullname.title()+"!")
 
 message="Hola","¡"+fullname.title()+"!"
 print(message)
+
+
+# WHITESPACES
+
+"""
+    Whitespaces se refiere a cualquier caracter que no se imprime, es decir, un espacio en blanco,
+    un tabulador o un salto de linea. Los whitespaces se utilizan comúnmente para organizar
+    las salidas en pantalla de tal manera que sea mas amigable de leer o ver para los usuarios
+"""
+
+print("Python")  
+print("\tPython") # tabulador de python
+print("\t\tPython") # tabulador de python
+
+print("Lenguajes: \n\tPython\n\tJava\n\tJavaScript") # Salto de linea
+
+# Eliminacion de espacios en blanco
+favorite_lenguage = " Python "
+print(favorite_lenguage)
+print(favorite_lenguage.rstrip()) # Quita espacios ala derecha
+print(favorite_lenguage.lstrip()) # Quita espacios ala izquierda
+print(favorite_lenguage.strip()) # Quita espacios
+
+# SYNTAX ERROR con strings
+print("\nSyntax: Error con String")
+message = 'Una fortaleza de python es su comunidad activa. '
+print(message)
