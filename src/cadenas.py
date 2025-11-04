@@ -82,3 +82,30 @@ print(favorite_lenguage.strip()) # Quita espacios
 print("\nSyntax: Error con String")
 message = 'Una fortaleza de python es su comunidad activa. '
 print(message)
+
+"""
+    F-Strings
+
+"""
+
+firstname= "charly"
+lastname="mercury"
+fullname= f"{firstname.title()} {lastname}"
+print(fullname)
+
+"""
+    Ejercicio
+    Imprime el nombre de un personaje famoso y una
+    cita famosa que haya dicho.
+
+    Ejemplo:
+
+        "Charly mercury una vez dijo, el 103 es mi grupo favorito"
+
+"""
+
+famoso = "Socrates"
+frase = '"Solo sé que no sé nada"'
+
+fullfrase = f"{famoso} una vez dijo: {frase}"
+print(fullfrase)
