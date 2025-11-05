@@ -16,3 +16,53 @@ print(bicycles[-2].title(), type(bicycles[-2]))
 print(bicycles[-3].title(), type(bicycles[-3]))
 print(bicycles[-4].title(), type(bicycles[-4]))
 
+message = "My first bicycle was a "+bicycles[0]
+print(message)
+
+
+# AGREGAR ELEMENTOS A UNA LISTA
+
+motorcycles = ["honda","Yamaha","suzuki"]
+print("Lista original",motorcycles)
+
+motorcycles.append("motito")
+print("Lista despues del append:",motorcycles)
+
+"""
+    El metodo append() agrega 
+    elementos al final de la lista
+"""
+
+# CREAR UNA LISTA VACIA DE MANERA DINAMICA
+
+cars= []
+print("Lista de carros",cars)
+cars.append("bmw")
+print("Lista de carros",cars)
+cars.append("audi")
+print("Lista de carros",cars)
+cars.append("toyota")
+print("Lista de carros",cars)
+
+# AGREGAR ELEMENTOS EN UNA POSICION ESPECIFICA
+
+print(motorcycles)
+motorcycles.insert(0,"ducati")
+print(motorcycles)
+motorcycles.insert(1,"motota")
+print(motorcycles)  
+
+
+# ELIMINAR ELEMENTOS DE UNA LISTA USANDO DEL 
+
+print("lista original de las motocicletas", motorcycles)
+del motorcycles[0]
+print("Lista despues de eliminar el primer elemento",motorcycles)
+
+# ELIMINAR ELEMENTOS USANDO EL METODO POP()
+
+print("----------------------------POP-----------------------------------")
+print("Lista original antes de usar el pop()",motorcycles)
+popmotorcycles = motorcycles.pop(1)
+print("lista de motocicletas despues de usar pop(:)",motorcycles)
+print("motocicleta eliminada: ",popmotorcycles)
