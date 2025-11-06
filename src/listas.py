@@ -54,7 +54,7 @@ print(motorcycles)
 
 
 # ELIMINAR ELEMENTOS DE UNA LISTA USANDO DEL 
-
+# (Statement)
 print("lista original de las motocicletas", motorcycles)
 del motorcycles[0]
 print("Lista despues de eliminar el primer elemento",motorcycles)
@@ -66,3 +66,45 @@ print("Lista original antes de usar el pop()",motorcycles)
 popmotorcycles = motorcycles.pop(1)
 print("lista de motocicletas despues de usar pop(:)",motorcycles)
 print("motocicleta eliminada: ",popmotorcycles)
+
+print(motorcycles)
+motorcycles.remove("motito")
+print(motorcycles)
+
+"""
+    print()
+    type()      Built-in
+    str()
+    len()
+
+"""
+"""
+    insert()
+    append()
+    pop()           Metodos de las listas
+    remove()
+    sort()
+    reverse()
+
+"""
+# ORDENAR LISTAS permanentemente
+
+
+carros = ["bmw","kia","toyota","ford"]
+print(carros)
+carros.sort(reverse=True)
+print(carros)
+
+# CANTIDAD DE ELEMENTOS EN UNA LISTA (len())
+
+print(len(carros))
+
+favorite_colors=["verde","azul","negro","rojo","celeste"]
+print(favorite_colors   )
+favorite_colors.reverse()
+print(favorite_colors)
+
+sorted_student=favorite_colors
+
+print(sorted_student)
+
