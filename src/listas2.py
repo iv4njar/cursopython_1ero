@@ -30,3 +30,6 @@ print("lista copiada con list(): ",players_copy)
 
 players_copy = players.copy()  # otra forma de copiar una lista
 print("lista copiada con copy(): ",players_copy)
+
+cars = ["bwm","toyota","volkkswagen","porche"]
+print(cars)
