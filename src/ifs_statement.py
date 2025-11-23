@@ -201,8 +201,8 @@ guisos_solicitados = ["barbacha","mole","salsa verde"]
 
 print("Que guiso desea ordenar")
 for guiso in guisos_solicitados:
-    print(guisos_disponibles)
     if guiso in guisos_disponibles:
         print(f"Si tenemos {guiso}")
     else:
         message = """Lo siento, no tenemos {guiso} disponible"""
+
